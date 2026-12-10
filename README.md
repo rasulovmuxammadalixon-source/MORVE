@@ -1,36 +1,116 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+MORVE — Evolve Beyond Limits
 
-## Getting Started
+A modern fashion e-commerce web application built with Next.js, React, and MongoDB.
 
-First, run the development server:
+Live Demo: https://morvebest.vercel.app/
+Repository: https://github.com/rasulovmuxammadalixon-source/MORVE
 
-```bash
+---
+
+About the Project
+
+MORVE is a fashion e-commerce project focused on delivering a modern shopping experience through a clean interface, responsive design, and practical functionality.
+
+The application includes a product catalog, shopping-related features, user authentication, and administrative functionality. It is built with a full-stack architecture using Next.js and MongoDB.
+
+Features
+
+- Product Catalog — browse and explore products.
+- Shopping Cart — manage selected products.
+- Wishlist — save products for later.
+- User Authentication — registration, login, and profile functionality.
+- Product Reviews — submit and display customer feedback.
+- Admin Functionality — administrative routes and management features.
+- Responsive Interface — layouts designed for different screen sizes.
+- Animations — interactive UI elements and transitions.
+- Database Integration — MongoDB with Mongoose.
+- API Routes — server-side functionality through Next.js App Router.
+
+Note: Features and integrations may depend on the current deployment configuration.
+
+Tech Stack
+
+Frontend
+
+- Next.js 15
+- React 18
+- JavaScript
+- Tailwind CSS 4
+- Framer Motion
+- Swiper
+- Lucide React
+
+Backend
+
+- Next.js App Router
+- Node.js
+- MongoDB
+- Mongoose
+- JWT Authentication
+- bcryptjs
+
+Tools & Services
+
+- Git
+- GitHub
+- Vercel
+- Uploadcare
+
+Project Structure
+
+MORVE/
+├── app/              # Application pages and API routes
+├── components/       # Reusable UI components
+├── context/          # React context providers
+├── lib/              # Utility functions and helpers
+├── models/           # MongoDB models
+├── public/           # Static assets
+├── .env.example      # Environment variable template
+└── package.json
+
+Getting Started
+
+1. Clone the repository
+
+git clone https://github.com/rasulovmuxammadalixon-source/MORVE.git
+
+2. Navigate to the project
+
+cd MORVE
+
+3. Install dependencies
+
+npm install
+
+4. Configure environment variables
+
+Create a ".env.local" file in the root directory and configure the required environment variables.
+
+Use ".env.example" as a reference.
+
+Important: Never commit real passwords, API keys, database credentials, or other private secrets.
+
+5. Run the development server
+
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open http://localhost:3000 to view the application.
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+Deployment
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+The project is deployed using Vercel.
 
-## Learn More
+Live Demo: https://morvebest.vercel.app/
 
-To learn more about Next.js, take a look at the following resources:
+Developer
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Muhammadalixon Rasulov
+Frontend Developer | Uzbekistan
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+- GitHub: https://github.com/rasulovmuxammadalixon-source
 
-## Deploy on Vercel
+---
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Built with a focus on modern web development, user experience, and practical full-stack skills.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+MORVE — Evolve Beyond Limits.
